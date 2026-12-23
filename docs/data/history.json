@@ -2608,12 +2608,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 1339.48,
-        "ma25": 1331.41,
-        "ma50": 1333.73,
-        "disparity25": 100.61,
-        "disparity50": 100.43,
-        "primary_disparity": 100.43,
+        "close": 1339.18,
+        "ma25": 1331.4,
+        "ma50": 1333.72,
+        "disparity25": 100.58,
+        "disparity50": 100.41,
+        "primary_disparity": 100.41,
         "zone": "cooldown"
       }
     ]
@@ -5227,12 +5227,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 161.58,
+        "close": 161.63,
         "ma25": 160.57,
         "ma50": 159.42,
-        "disparity25": 100.63,
-        "disparity50": 101.36,
-        "primary_disparity": 101.36,
+        "disparity25": 100.66,
+        "disparity50": 101.39,
+        "primary_disparity": 101.39,
         "zone": "cooldown"
       }
     ]
@@ -5254,16 +5254,6 @@
     "disparity_meaningful": false,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 98.29,
-        "ma25": 99.12,
-        "ma50": 99.18,
-        "disparity25": 99.16,
-        "disparity50": 99.1,
-        "primary_disparity": 99.1,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 97.94,
@@ -7765,13 +7755,13 @@
         "zone": "cooldown"
       },
       {
-        "date": "2026-12-22",
-        "close": 106.13,
-        "ma25": 104.91,
-        "ma50": 103.53,
-        "disparity25": 101.16,
-        "disparity50": 102.5,
-        "primary_disparity": 102.5,
+        "date": "2026-12-23",
+        "close": 106.31,
+        "ma25": 104.92,
+        "ma50": 103.54,
+        "disparity25": 101.33,
+        "disparity50": 102.68,
+        "primary_disparity": 102.68,
         "zone": "cooldown"
       }
     ]
@@ -12872,16 +12862,6 @@
     "primary_window": 50,
     "data": [
       {
-        "date": "2025-12-22",
-        "close": 58.01,
-        "ma25": 58.3,
-        "ma50": 58.97,
-        "disparity25": 99.51,
-        "disparity50": 98.38,
-        "primary_disparity": 98.38,
-        "zone": "cooldown"
-      },
-      {
         "date": "2025-12-23",
         "close": 58.38,
         "ma25": 58.24,
@@ -15383,12 +15363,22 @@
       },
       {
         "date": "2026-12-22",
-        "close": 84.26,
+        "close": 84.34,
         "ma25": 82.19,
         "ma50": 88.87,
-        "disparity25": 102.52,
-        "disparity50": 94.81,
-        "primary_disparity": 94.81,
+        "disparity25": 102.62,
+        "disparity50": 94.9,
+        "primary_disparity": 94.9,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 83.71,
+        "ma25": 82.1,
+        "ma50": 88.67,
+        "disparity25": 101.96,
+        "disparity50": 94.41,
+        "primary_disparity": 94.41,
         "zone": "cooldown"
       }
     ]
@@ -15410,16 +15400,6 @@
     "disparity_meaningful": false,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 4469.4,
-        "ma25": 4232.57,
-        "ma50": 4167.44,
-        "disparity25": 105.6,
-        "disparity50": 107.25,
-        "primary_disparity": 107.25,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 4505.7,
@@ -17922,12 +17902,22 @@
       },
       {
         "date": "2026-12-22",
-        "close": 3615.7,
-        "ma25": 3693.07,
-        "ma50": 3870.4,
-        "disparity25": 97.91,
-        "disparity50": 93.42,
-        "primary_disparity": 93.42,
+        "close": 3607.3,
+        "ma25": 3692.73,
+        "ma50": 3870.24,
+        "disparity25": 97.69,
+        "disparity50": 93.21,
+        "primary_disparity": 93.21,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 3604.6,
+        "ma25": 3682.35,
+        "ma50": 3858.78,
+        "disparity25": 97.89,
+        "disparity50": 93.41,
+        "primary_disparity": 93.41,
         "zone": "cooldown"
       }
     ]
@@ -17949,16 +17939,6 @@
     "disparity_meaningful": false,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 67.91,
-        "ma25": 57.88,
-        "ma50": 53.57,
-        "disparity25": 117.32,
-        "disparity50": 126.76,
-        "primary_disparity": 126.76,
-        "zone": "caution"
-      },
       {
         "date": "2025-12-23",
         "close": 70.49,
@@ -20461,12 +20441,22 @@
       },
       {
         "date": "2026-12-22",
-        "close": 41.73,
-        "ma25": 43.37,
-        "ma50": 48.29,
-        "disparity25": 96.2,
-        "disparity50": 86.41,
-        "primary_disparity": 86.41,
+        "close": 40.98,
+        "ma25": 43.34,
+        "ma50": 48.27,
+        "disparity25": 94.54,
+        "disparity50": 84.89,
+        "primary_disparity": 84.89,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 41.05,
+        "ma25": 43.09,
+        "ma50": 47.91,
+        "disparity25": 95.25,
+        "disparity50": 85.67,
+        "primary_disparity": 85.67,
         "zone": "cooldown"
       }
     ]
@@ -20488,16 +20478,6 @@
     "disparity_meaningful": false,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 5.44,
-        "ma25": 5.21,
-        "ma50": 5.12,
-        "disparity25": 104.27,
-        "disparity50": 106.11,
-        "primary_disparity": 106.11,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 5.48,
@@ -23000,12 +22980,22 @@
       },
       {
         "date": "2026-12-22",
-        "close": 5.49,
-        "ma25": 5.49,
+        "close": 5.39,
+        "ma25": 5.48,
         "ma50": 5.95,
-        "disparity25": 100.05,
-        "disparity50": 92.2,
-        "primary_disparity": 92.2,
+        "disparity25": 98.3,
+        "disparity50": 90.55,
+        "primary_disparity": 90.55,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 5.43,
+        "ma25": 5.46,
+        "ma50": 5.93,
+        "disparity25": 99.42,
+        "disparity50": 91.6,
+        "primary_disparity": 91.6,
         "zone": "cooldown"
       }
     ]
@@ -23027,16 +23017,6 @@
     "disparity_meaningful": false,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 3.96,
-        "ma25": 4.48,
-        "ma50": 4.13,
-        "disparity25": 88.48,
-        "disparity50": 96.0,
-        "primary_disparity": 96.0,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 4.41,
@@ -25539,12 +25519,22 @@
       },
       {
         "date": "2026-12-22",
-        "close": 3.52,
+        "close": 3.58,
         "ma25": 3.55,
         "ma50": 3.28,
-        "disparity25": 99.26,
-        "disparity50": 107.52,
-        "primary_disparity": 107.52,
+        "disparity25": 100.75,
+        "disparity50": 109.16,
+        "primary_disparity": 109.16,
+        "zone": "normal"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 3.54,
+        "ma25": 3.57,
+        "ma50": 3.28,
+        "disparity25": 99.17,
+        "disparity50": 107.68,
+        "primary_disparity": 107.68,
         "zone": "normal"
       }
     ]
@@ -29208,12 +29198,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 47530.05,
-        "ma25": 49173.24,
-        "ma50": 58348.55,
-        "disparity25": 96.66,
-        "disparity50": 81.46,
-        "primary_disparity": 81.46,
+        "close": 47075.04,
+        "ma25": 49155.04,
+        "ma50": 58339.45,
+        "disparity25": 95.77,
+        "disparity50": 80.69,
+        "primary_disparity": 80.69,
         "zone": "cooldown"
       }
     ]
@@ -32877,12 +32867,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 1530.17,
-        "ma25": 1497.94,
-        "ma50": 1707.56,
-        "disparity25": 102.15,
-        "disparity50": 89.61,
-        "primary_disparity": 89.61,
+        "close": 1518.28,
+        "ma25": 1497.47,
+        "ma50": 1707.32,
+        "disparity25": 101.39,
+        "disparity50": 88.93,
+        "primary_disparity": 88.93,
         "zone": "cooldown"
       }
     ]
@@ -37915,12 +37905,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 5275.4,
-        "ma25": 5124.57,
-        "ma50": 5306.07,
-        "disparity25": 102.94,
-        "disparity50": 99.42,
-        "primary_disparity": 99.42,
+        "close": 5201.81,
+        "ma25": 5121.62,
+        "ma50": 5304.6,
+        "disparity25": 101.57,
+        "disparity50": 98.06,
+        "primary_disparity": 98.06,
         "zone": "cooldown"
       }
     ]
@@ -40384,12 +40374,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 808.88,
-        "ma25": 790.57,
-        "ma50": 822.71,
-        "disparity25": 102.32,
-        "disparity50": 98.32,
-        "primary_disparity": 98.32,
+        "close": 795.77,
+        "ma25": 790.04,
+        "ma50": 822.45,
+        "disparity25": 100.72,
+        "disparity50": 96.76,
+        "primary_disparity": 96.76,
         "zone": "cooldown"
       }
     ]
@@ -42853,12 +42843,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 741.44,
-        "ma25": 714.43,
-        "ma50": 717.97,
-        "disparity25": 103.78,
-        "disparity50": 103.27,
-        "primary_disparity": 103.27,
+        "close": 737.25,
+        "ma25": 714.26,
+        "ma50": 717.88,
+        "disparity25": 103.22,
+        "disparity50": 102.7,
+        "primary_disparity": 102.7,
         "zone": "cooldown"
       }
     ]
@@ -45292,12 +45282,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 60728.99,
-        "ma25": 59277.85,
-        "ma50": 61174.32,
-        "disparity25": 102.45,
-        "disparity50": 99.27,
-        "primary_disparity": 99.27,
+        "close": 60222.17,
+        "ma25": 59257.58,
+        "ma50": 61164.18,
+        "disparity25": 101.63,
+        "disparity50": 98.46,
+        "primary_disparity": 98.46,
         "zone": "cooldown"
       }
     ]
@@ -45319,16 +45309,6 @@
     "disparity_meaningful": true,
     "primary_window": 50,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 28149.64,
-        "ma25": 27561.36,
-        "ma50": 27648.52,
-        "disparity25": 102.13,
-        "disparity50": 101.81,
-        "primary_disparity": 101.81,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 28310.47,
@@ -47730,13 +47710,13 @@
         "zone": "cooldown"
       },
       {
-        "date": "2026-12-22",
-        "close": 38667.49,
-        "ma25": 38889.73,
-        "ma50": 41846.65,
-        "disparity25": 99.43,
-        "disparity50": 92.4,
-        "primary_disparity": 92.4,
+        "date": "2026-12-23",
+        "close": 37271.13,
+        "ma25": 38833.87,
+        "ma50": 41818.72,
+        "disparity25": 95.98,
+        "disparity50": 89.13,
+        "primary_disparity": 89.13,
         "zone": "cooldown"
       }
     ]
@@ -50266,6 +50246,16 @@
         "disparity25": 101.8,
         "disparity50": 98.91,
         "primary_disparity": 98.91,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07,
+        "ma25": 7215.59,
+        "ma50": 7419.99,
+        "disparity25": 101.42,
+        "disparity50": 98.63,
+        "primary_disparity": 98.63,
         "zone": "cooldown"
       }
     ]
@@ -57874,16 +57864,6 @@
         "disparity50": 82.15,
         "primary_disparity": 100.02,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 134.93,
-        "ma25": 140.57,
-        "ma50": 170.35,
-        "disparity25": 95.99,
-        "disparity50": 79.21,
-        "primary_disparity": 95.99,
-        "zone": "cooldown"
       }
     ]
   },
@@ -60413,16 +60393,6 @@
         "disparity50": 102.64,
         "primary_disparity": 111.16,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 475.64,
-        "ma25": 453.11,
-        "ma50": 489.6,
-        "disparity25": 104.97,
-        "disparity50": 97.15,
-        "primary_disparity": 104.97,
-        "zone": "cooldown"
       }
     ]
   },
@@ -61365,7 +61335,7 @@
       },
       {
         "date": "2026-05-06",
-        "close": 423.22,
+        "close": 423.21,
         "ma25": 386.54,
         "ma50": 352.99,
         "disparity25": 109.49,
@@ -62951,16 +62921,6 @@
         "disparity25": 118.82,
         "disparity50": 119.36,
         "primary_disparity": 118.82,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 388.94,
-        "ma25": 338.71,
-        "ma50": 335.63,
-        "disparity25": 114.83,
-        "disparity50": 115.88,
-        "primary_disparity": 114.83,
         "zone": "normal"
       }
     ]
@@ -65491,16 +65451,6 @@
         "disparity50": 98.46,
         "primary_disparity": 116.97,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 161.53,
-        "ma25": 150.17,
-        "ma50": 175.55,
-        "disparity25": 107.57,
-        "disparity50": 92.01,
-        "primary_disparity": 107.57,
-        "zone": "normal"
       }
     ]
   },
@@ -68030,16 +67980,6 @@
         "disparity50": 98.72,
         "primary_disparity": 102.0,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 161.79,
-        "ma25": 161.69,
-        "ma50": 167.05,
-        "disparity25": 100.06,
-        "disparity50": 96.85,
-        "primary_disparity": 100.06,
-        "zone": "cooldown"
       }
     ]
   },
@@ -68060,16 +68000,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 1365.22,
-        "ma25": 1315.88,
-        "ma50": 1289.94,
-        "disparity25": 103.75,
-        "disparity50": 105.84,
-        "primary_disparity": 103.75,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 1355.47,
@@ -70489,6 +70419,16 @@
         "disparity50": 96.81,
         "primary_disparity": 100.05,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 3510.0,
+        "ma25": 3710.8,
+        "ma50": 3832.6,
+        "disparity25": 94.59,
+        "disparity50": 91.58,
+        "primary_disparity": 94.59,
+        "zone": "cooldown"
       }
     ]
   },
@@ -70509,16 +70449,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 3199.99,
-        "ma25": 3164.86,
-        "ma50": 3247.02,
-        "disparity25": 101.11,
-        "disparity50": 98.55,
-        "primary_disparity": 101.11,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 3195.03,
@@ -72938,6 +72868,16 @@
         "disparity50": 123.11,
         "primary_disparity": 115.48,
         "zone": "normal"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 4200.0,
+        "ma25": 4049.6,
+        "ma50": 3792.2,
+        "disparity25": 103.71,
+        "disparity50": 110.75,
+        "primary_disparity": 103.71,
+        "zone": "cooldown"
       }
     ]
   },
@@ -75467,16 +75407,6 @@
         "disparity50": 96.84,
         "primary_disparity": 109.74,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 208.36,
-        "ma25": 204.81,
-        "ma50": 229.51,
-        "disparity25": 101.73,
-        "disparity50": 90.79,
-        "primary_disparity": 101.73,
-        "zone": "cooldown"
       }
     ]
   },
@@ -78005,16 +77935,6 @@
         "disparity25": 95.88,
         "disparity50": 77.13,
         "primary_disparity": 95.88,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 93.31,
-        "ma25": 104.07,
-        "ma50": 128.58,
-        "disparity25": 89.66,
-        "disparity50": 72.57,
-        "primary_disparity": 89.66,
         "zone": "cooldown"
       }
     ]
@@ -80545,16 +80465,6 @@
         "disparity50": 105.36,
         "primary_disparity": 108.77,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 422.1,
-        "ma25": 433.71,
-        "ma50": 446.91,
-        "disparity25": 97.32,
-        "disparity50": 94.45,
-        "primary_disparity": 97.32,
-        "zone": "cooldown"
       }
     ]
   },
@@ -83084,16 +82994,6 @@
         "disparity50": 101.87,
         "primary_disparity": 105.72,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 277.71,
-        "ma25": 303.69,
-        "ma50": 315.07,
-        "disparity25": 91.45,
-        "disparity50": 88.14,
-        "primary_disparity": 91.45,
-        "zone": "cooldown"
       }
     ]
   },
@@ -85622,16 +85522,6 @@
         "disparity25": 116.02,
         "disparity50": 102.91,
         "primary_disparity": 116.02,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 187.13,
-        "ma25": 170.45,
-        "ma50": 190.26,
-        "disparity25": 109.79,
-        "disparity50": 98.36,
-        "primary_disparity": 109.79,
         "zone": "normal"
       }
     ]
@@ -90644,12 +90534,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 1208000.0,
-        "ma25": 1194440.0,
-        "ma50": 1238680.0,
-        "disparity25": 101.14,
-        "disparity50": 97.52,
-        "primary_disparity": 101.14,
+        "close": 1177000.0,
+        "ma25": 1193200.0,
+        "ma50": 1238060.0,
+        "disparity25": 98.64,
+        "disparity50": 95.07,
+        "primary_disparity": 98.64,
         "zone": "cooldown"
       }
     ]
@@ -93113,12 +93003,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 184700.0,
-        "ma25": 183140.0,
-        "ma50": 197580.0,
-        "disparity25": 100.85,
-        "disparity50": 93.48,
-        "primary_disparity": 100.85,
+        "close": 180800.0,
+        "ma25": 182984.0,
+        "ma50": 197502.0,
+        "disparity25": 98.81,
+        "disparity50": 91.54,
+        "primary_disparity": 98.81,
         "zone": "cooldown"
       }
     ]
@@ -95649,16 +95539,6 @@
         "disparity50": 101.62,
         "primary_disparity": 111.5,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 773.91,
-        "ma25": 719.67,
-        "ma50": 782.96,
-        "disparity25": 107.54,
-        "disparity50": 98.84,
-        "primary_disparity": 107.54,
-        "zone": "normal"
       }
     ]
   },
@@ -98101,12 +97981,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 9317.0,
-        "ma25": 8982.48,
-        "ma50": 10307.24,
-        "disparity25": 103.72,
-        "disparity50": 90.39,
-        "primary_disparity": 103.72,
+        "close": 9239.0,
+        "ma25": 8979.36,
+        "ma50": 10305.68,
+        "disparity25": 102.89,
+        "disparity50": 89.65,
+        "primary_disparity": 102.89,
         "zone": "cooldown"
       }
     ]
@@ -100637,16 +100517,6 @@
         "disparity50": 77.14,
         "primary_disparity": 101.63,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 86.34,
-        "ma25": 89.79,
-        "ma50": 117.08,
-        "disparity25": 96.16,
-        "disparity50": 73.74,
-        "primary_disparity": 96.16,
-        "zone": "cooldown"
       }
     ]
   },
@@ -101949,7 +101819,7 @@
       },
       {
         "date": "2026-06-29",
-        "close": 651.32,
+        "close": 651.33,
         "ma25": 590.38,
         "ma50": 516.19,
         "disparity25": 110.32,
@@ -103175,16 +103045,6 @@
         "disparity25": 117.87,
         "disparity50": 112.3,
         "primary_disparity": 117.87,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 351.5,
-        "ma25": 313.73,
-        "ma50": 325.62,
-        "disparity25": 112.04,
-        "disparity50": 107.95,
-        "primary_disparity": 112.04,
         "zone": "normal"
       }
     ]
@@ -105715,16 +105575,6 @@
         "disparity50": 105.83,
         "primary_disparity": 114.31,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 588.95,
-        "ma25": 538.68,
-        "ma50": 574.7,
-        "disparity25": 109.33,
-        "disparity50": 102.48,
-        "primary_disparity": 109.33,
-        "zone": "normal"
       }
     ]
   },
@@ -108187,12 +108037,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 33850.0,
-        "ma25": 31486.0,
-        "ma50": 37484.0,
-        "disparity25": 107.51,
-        "disparity50": 90.31,
-        "primary_disparity": 107.51,
+        "close": 33750.0,
+        "ma25": 31482.0,
+        "ma50": 37482.0,
+        "disparity25": 107.2,
+        "disparity50": 90.04,
+        "primary_disparity": 107.2,
         "zone": "normal"
       }
     ]
@@ -109636,12 +109486,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 12420.0,
-        "ma25": 12215.4,
-        "ma50": 12993.6,
-        "disparity25": 101.67,
-        "disparity50": 95.59,
-        "primary_disparity": 95.59,
+        "close": 12060.0,
+        "ma25": 12201.0,
+        "ma50": 12986.4,
+        "disparity25": 98.84,
+        "disparity50": 92.87,
+        "primary_disparity": 92.87,
         "zone": "cooldown"
       }
     ]
@@ -112172,16 +112022,6 @@
         "disparity50": 94.1,
         "primary_disparity": 102.6,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 347.09,
-        "ma25": 347.96,
-        "ma50": 378.56,
-        "disparity25": 99.75,
-        "disparity50": 91.69,
-        "primary_disparity": 99.75,
-        "zone": "cooldown"
       }
     ]
   },
@@ -114710,16 +114550,6 @@
         "disparity25": 104.79,
         "disparity50": 87.71,
         "primary_disparity": 104.79,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 56.87,
-        "ma25": 56.55,
-        "ma50": 66.6,
-        "disparity25": 100.57,
-        "disparity50": 85.38,
-        "primary_disparity": 100.57,
         "zone": "cooldown"
       }
     ]
@@ -117250,16 +117080,6 @@
         "disparity50": 96.0,
         "primary_disparity": 103.33,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 37.72,
-        "ma25": 38.16,
-        "ma50": 40.93,
-        "disparity25": 98.85,
-        "disparity50": 92.15,
-        "primary_disparity": 98.85,
-        "zone": "cooldown"
       }
     ]
   },
@@ -117280,16 +117100,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 50.04,
-        "ma25": 46.85,
-        "ma50": 45.8,
-        "disparity25": 106.83,
-        "disparity50": 109.26,
-        "primary_disparity": 106.83,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 49.16,
@@ -119709,6 +119519,16 @@
         "disparity50": 84.77,
         "primary_disparity": 97.55,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 82.1,
+        "ma25": 87.62,
+        "ma50": 100.15,
+        "disparity25": 93.7,
+        "disparity50": 81.98,
+        "primary_disparity": 93.7,
+        "zone": "cooldown"
       }
     ]
   },
@@ -119981,7 +119801,7 @@
       },
       {
         "date": "2026-01-29",
-        "close": 1446.3,
+        "close": 1446.29,
         "ma25": 1250.75,
         "ma50": 1152.8,
         "disparity25": 115.63,
@@ -122238,16 +122058,6 @@
         "disparity50": 96.52,
         "primary_disparity": 105.27,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 1350.0,
-        "ma25": 1335.84,
-        "ma50": 1451.39,
-        "disparity25": 101.06,
-        "disparity50": 93.01,
-        "primary_disparity": 101.06,
-        "zone": "cooldown"
       }
     ]
   },
@@ -124776,16 +124586,6 @@
         "disparity25": 98.12,
         "disparity50": 88.33,
         "primary_disparity": 98.12,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 299.95,
-        "ma25": 321.84,
-        "ma50": 355.81,
-        "disparity25": 93.2,
-        "disparity50": 84.3,
-        "primary_disparity": 93.2,
         "zone": "cooldown"
       }
     ]
@@ -127316,16 +127116,6 @@
         "disparity50": 87.05,
         "primary_disparity": 98.28,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 180.08,
-        "ma25": 193.25,
-        "ma50": 216.98,
-        "disparity25": 93.18,
-        "disparity50": 82.99,
-        "primary_disparity": 93.18,
-        "zone": "cooldown"
       }
     ]
   },
@@ -128002,7 +127792,7 @@
         "ma25": 147.1,
         "ma50": 147.3,
         "disparity25": 97.73,
-        "disparity50": 97.6,
+        "disparity50": 97.59,
         "primary_disparity": 97.73,
         "zone": "cooldown"
       },
@@ -129855,16 +129645,6 @@
         "disparity50": 97.7,
         "primary_disparity": 103.15,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 138.4,
-        "ma25": 142.33,
-        "ma50": 149.48,
-        "disparity25": 97.24,
-        "disparity50": 92.59,
-        "primary_disparity": 97.24,
-        "zone": "cooldown"
       }
     ]
   },
@@ -129888,7 +129668,7 @@
       {
         "date": "2025-12-23",
         "close": 6490.67,
-        "ma25": 6286.27,
+        "ma25": 6286.28,
         "ma50": 6278.41,
         "disparity25": 103.25,
         "disparity50": 103.38,
@@ -130638,7 +130418,7 @@
       {
         "date": "2026-04-16",
         "close": 9096.47,
-        "ma25": 7956.59,
+        "ma25": 7956.58,
         "ma50": 8124.14,
         "disparity25": 114.33,
         "disparity50": 111.97,
@@ -130688,7 +130468,7 @@
       {
         "date": "2026-04-23",
         "close": 9028.97,
-        "ma25": 8199.02,
+        "ma25": 8199.01,
         "ma50": 8215.58,
         "disparity25": 110.12,
         "disparity50": 109.9,
@@ -132307,12 +132087,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 8193.0,
-        "ma25": 8379.96,
-        "ma50": 9006.32,
-        "disparity25": 97.77,
-        "disparity50": 90.97,
-        "primary_disparity": 97.77,
+        "close": 8054.0,
+        "ma25": 8374.4,
+        "ma50": 9003.54,
+        "disparity25": 96.17,
+        "disparity50": 89.45,
+        "primary_disparity": 96.17,
         "zone": "cooldown"
       }
     ]
@@ -134756,13 +134536,13 @@
       },
       {
         "date": "2026-12-23",
-        "close": 28615.0,
-        "ma25": 27220.2,
-        "ma50": 30010.6,
-        "disparity25": 105.12,
-        "disparity50": 95.35,
-        "primary_disparity": 105.12,
-        "zone": "normal"
+        "close": 27290.0,
+        "ma25": 27167.2,
+        "ma50": 29984.1,
+        "disparity25": 100.45,
+        "disparity50": 91.01,
+        "primary_disparity": 100.45,
+        "zone": "cooldown"
       }
     ]
   },
@@ -135425,7 +135205,7 @@
       },
       {
         "date": "2026-03-26",
-        "close": 296.93,
+        "close": 296.92,
         "ma25": 307.16,
         "ma50": 287.06,
         "disparity25": 96.67,
@@ -137292,16 +137072,6 @@
         "disparity50": 92.66,
         "primary_disparity": 106.02,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 223.92,
-        "ma25": 230.13,
-        "ma50": 260.46,
-        "disparity25": 97.3,
-        "disparity50": 85.97,
-        "primary_disparity": 97.3,
-        "zone": "cooldown"
       }
     ]
   },
@@ -139744,12 +139514,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 45950.0,
-        "ma25": 45033.2,
-        "ma50": 47190.6,
-        "disparity25": 102.04,
-        "disparity50": 97.37,
-        "primary_disparity": 102.04,
+        "close": 45190.0,
+        "ma25": 45002.8,
+        "ma50": 47175.4,
+        "disparity25": 100.42,
+        "disparity50": 95.79,
+        "primary_disparity": 100.42,
         "zone": "cooldown"
       }
     ]
@@ -142193,12 +141963,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 38960.0,
-        "ma25": 35869.0,
-        "ma50": 36905.1,
-        "disparity25": 108.62,
-        "disparity50": 105.57,
-        "primary_disparity": 108.62,
+        "close": 38020.0,
+        "ma25": 35831.4,
+        "ma50": 36886.3,
+        "disparity25": 106.11,
+        "disparity50": 103.07,
+        "primary_disparity": 106.11,
         "zone": "normal"
       }
     ]
@@ -149800,12 +149570,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 172800.0,
-        "ma25": 166668.0,
-        "ma50": 175876.0,
-        "disparity25": 103.68,
-        "disparity50": 98.25,
-        "primary_disparity": 103.68,
+        "close": 168200.0,
+        "ma25": 166484.0,
+        "ma50": 175784.0,
+        "disparity25": 101.03,
+        "disparity50": 95.69,
+        "primary_disparity": 101.03,
         "zone": "cooldown"
       }
     ]
@@ -152269,12 +152039,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 53300.0,
-        "ma25": 51912.0,
-        "ma50": 54614.0,
-        "disparity25": 102.67,
-        "disparity50": 97.59,
-        "primary_disparity": 102.67,
+        "close": 52800.0,
+        "ma25": 51892.0,
+        "ma50": 54604.0,
+        "disparity25": 101.75,
+        "disparity50": 96.7,
+        "primary_disparity": 101.75,
         "zone": "cooldown"
       }
     ]
@@ -152421,9 +152191,9 @@
         "close": 5485.14,
         "ma25": 4883.28,
         "ma50": 4713.65,
-        "disparity25": 112.32,
+        "disparity25": 112.33,
         "disparity50": 116.37,
-        "primary_disparity": 112.32,
+        "primary_disparity": 112.33,
         "zone": "normal"
       },
       {
@@ -152758,7 +152528,7 @@
       },
       {
         "date": "2026-03-05",
-        "close": 6151.03,
+        "close": 6151.02,
         "ma25": 5505.89,
         "ma50": 5335.15,
         "disparity25": 111.72,
@@ -154718,12 +154488,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 5527.0,
-        "ma25": 5648.96,
-        "ma50": 5731.92,
-        "disparity25": 97.84,
-        "disparity50": 96.42,
-        "primary_disparity": 97.84,
+        "close": 5487.0,
+        "ma25": 5647.36,
+        "ma50": 5731.12,
+        "disparity25": 97.16,
+        "disparity50": 95.74,
+        "primary_disparity": 97.16,
         "zone": "cooldown"
       }
     ]
@@ -157167,12 +156937,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 2334.5,
-        "ma25": 2170.94,
-        "ma50": 2249.87,
-        "disparity25": 107.53,
-        "disparity50": 103.76,
-        "primary_disparity": 107.53,
+        "close": 2296.0,
+        "ma25": 2169.4,
+        "ma50": 2249.1,
+        "disparity25": 105.84,
+        "disparity50": 102.09,
+        "primary_disparity": 105.84,
         "zone": "normal"
       }
     ]
@@ -159616,12 +159386,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 7374.0,
-        "ma25": 7206.92,
-        "ma50": 7497.48,
-        "disparity25": 102.32,
-        "disparity50": 98.35,
-        "primary_disparity": 102.32,
+        "close": 7317.0,
+        "ma25": 7204.64,
+        "ma50": 7496.34,
+        "disparity25": 101.56,
+        "disparity50": 97.61,
+        "primary_disparity": 101.56,
         "zone": "cooldown"
       }
     ]
@@ -159725,7 +159495,7 @@
       },
       {
         "date": "2026-01-07",
-        "close": 24774.41,
+        "close": 24774.4,
         "ma25": 23507.26,
         "ma50": 23616.52,
         "disparity25": 105.39,
@@ -159825,7 +159595,7 @@
       },
       {
         "date": "2026-01-22",
-        "close": 24774.41,
+        "close": 24774.4,
         "ma25": 24115.86,
         "ma50": 23795.77,
         "disparity25": 102.73,
@@ -159955,7 +159725,7 @@
       },
       {
         "date": "2026-02-10",
-        "close": 27760.16,
+        "close": 27760.17,
         "ma25": 25378.07,
         "ma50": 24393.31,
         "disparity25": 109.39,
@@ -160075,7 +159845,7 @@
       },
       {
         "date": "2026-03-02",
-        "close": 27760.16,
+        "close": 27760.17,
         "ma25": 26800.77,
         "ma50": 25458.32,
         "disparity25": 103.58,
@@ -160085,7 +159855,7 @@
       },
       {
         "date": "2026-03-03",
-        "close": 27942.77,
+        "close": 27942.76,
         "ma25": 26914.08,
         "ma50": 25542.02,
         "disparity25": 103.82,
@@ -160095,7 +159865,7 @@
       },
       {
         "date": "2026-03-04",
-        "close": 27059.37,
+        "close": 27059.38,
         "ma25": 27016.14,
         "ma50": 25609.43,
         "disparity25": 100.16,
@@ -160125,7 +159895,7 @@
       },
       {
         "date": "2026-03-09",
-        "close": 26417.81,
+        "close": 26417.8,
         "ma25": 27308.9,
         "ma50": 25849.57,
         "disparity25": 96.74,
@@ -160165,7 +159935,7 @@
       },
       {
         "date": "2026-03-13",
-        "close": 27404.84,
+        "close": 27404.83,
         "ma25": 27482.61,
         "ma50": 26154.57,
         "disparity25": 99.72,
@@ -162065,12 +161835,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 24800.0,
-        "ma25": 24573.0,
-        "ma50": 24770.7,
-        "disparity25": 100.92,
-        "disparity50": 100.12,
-        "primary_disparity": 100.92,
+        "close": 24565.0,
+        "ma25": 24563.6,
+        "ma50": 24766.0,
+        "disparity25": 100.01,
+        "disparity50": 99.19,
+        "primary_disparity": 100.01,
         "zone": "cooldown"
       }
     ]
@@ -164601,16 +164371,6 @@
         "disparity50": 107.69,
         "primary_disparity": 108.09,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 144.72,
-        "ma25": 145.28,
-        "ma50": 145.32,
-        "disparity25": 99.62,
-        "disparity50": 99.59,
-        "primary_disparity": 99.62,
-        "zone": "cooldown"
       }
     ]
   },
@@ -167053,12 +166813,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 14190.0,
-        "ma25": 13472.0,
-        "ma50": 13449.2,
-        "disparity25": 105.33,
-        "disparity50": 105.51,
-        "primary_disparity": 105.33,
+        "close": 14460.0,
+        "ma25": 13482.8,
+        "ma50": 13454.6,
+        "disparity25": 107.25,
+        "disparity50": 107.47,
+        "primary_disparity": 107.25,
         "zone": "normal"
       }
     ]
@@ -169650,16 +169410,6 @@
     "primary_window": 25,
     "data": [
       {
-        "date": "2025-12-22",
-        "close": 229.9,
-        "ma25": 225.22,
-        "ma50": 218.26,
-        "disparity25": 102.08,
-        "disparity50": 105.33,
-        "primary_disparity": 102.08,
-        "zone": "cooldown"
-      },
-      {
         "date": "2025-12-23",
         "close": 232.38,
         "ma25": 225.99,
@@ -172077,6 +171827,16 @@
         "disparity25": 100.77,
         "disparity50": 91.22,
         "primary_disparity": 100.77,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 496.5,
+        "ma25": 523.88,
+        "ma50": 576.16,
+        "disparity25": 94.77,
+        "disparity50": 86.17,
+        "primary_disparity": 94.77,
         "zone": "cooldown"
       }
     ]
@@ -174607,16 +174367,6 @@
         "disparity50": 89.83,
         "primary_disparity": 98.74,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 30.25,
-        "ma25": 32.67,
-        "ma50": 35.73,
-        "disparity25": 92.58,
-        "disparity50": 84.67,
-        "primary_disparity": 92.58,
-        "zone": "cooldown"
       }
     ]
   },
@@ -174637,16 +174387,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 220.05,
-        "ma25": 198.43,
-        "ma50": 180.64,
-        "disparity25": 110.89,
-        "disparity50": 121.82,
-        "primary_disparity": 110.89,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 215.06,
@@ -177066,6 +176806,16 @@
         "disparity50": 72.93,
         "primary_disparity": 89.72,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 532.0,
+        "ma25": 647.92,
+        "ma50": 790.56,
+        "disparity25": 82.11,
+        "disparity50": 67.29,
+        "primary_disparity": 82.11,
+        "zone": "cooldown"
       }
     ]
   },
@@ -177268,7 +177018,7 @@
       },
       {
         "date": "2026-01-22",
-        "close": 4261.43,
+        "close": 4261.42,
         "ma25": 3429.94,
         "ma50": 3251.3,
         "disparity25": 124.24,
@@ -179508,12 +179258,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 5701.0,
-        "ma25": 5587.4,
-        "ma50": 6832.26,
-        "disparity25": 102.03,
-        "disparity50": 83.44,
-        "primary_disparity": 102.03,
+        "close": 5549.0,
+        "ma25": 5581.32,
+        "ma50": 6829.22,
+        "disparity25": 99.42,
+        "disparity50": 81.25,
+        "primary_disparity": 99.42,
         "zone": "cooldown"
       }
     ]
@@ -179535,16 +179285,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 243.49,
-        "ma25": 259.4,
-        "ma50": 268.96,
-        "disparity25": 93.87,
-        "disparity50": 90.53,
-        "primary_disparity": 93.87,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 238.5,
@@ -181964,6 +181704,16 @@
         "disparity50": 54.79,
         "primary_disparity": 76.52,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 445.0,
+        "ma25": 632.42,
+        "ma50": 881.73,
+        "disparity25": 70.36,
+        "disparity50": 50.47,
+        "primary_disparity": 70.36,
+        "zone": "cooldown"
       }
     ]
   },
@@ -181984,16 +181734,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 11.97,
-        "ma25": 11.35,
-        "ma50": 11.81,
-        "disparity25": 105.49,
-        "disparity50": 101.33,
-        "primary_disparity": 105.49,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 12.04,
@@ -184452,6 +184192,16 @@
         "disparity25": 88.29,
         "disparity50": 71.67,
         "primary_disparity": 88.29,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 20.2,
+        "ma25": 23.18,
+        "ma50": 28.32,
+        "disparity25": 87.15,
+        "disparity50": 71.33,
+        "primary_disparity": 87.15,
         "zone": "cooldown"
       }
     ]
@@ -189454,12 +189204,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 82900.0,
-        "ma25": 81584.0,
-        "ma50": 94754.0,
-        "disparity25": 101.61,
-        "disparity50": 87.49,
-        "primary_disparity": 101.61,
+        "close": 79200.0,
+        "ma25": 81436.0,
+        "ma50": 94680.0,
+        "disparity25": 97.25,
+        "disparity50": 83.65,
+        "primary_disparity": 97.25,
         "zone": "cooldown"
       }
     ]
@@ -191923,12 +191673,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 76900.0,
-        "ma25": 75752.0,
-        "ma50": 80458.0,
-        "disparity25": 101.52,
-        "disparity50": 95.58,
-        "primary_disparity": 101.52,
+        "close": 74100.0,
+        "ma25": 75640.0,
+        "ma50": 80402.0,
+        "disparity25": 97.96,
+        "disparity50": 92.16,
+        "primary_disparity": 97.96,
         "zone": "cooldown"
       }
     ]
@@ -194372,12 +194122,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 5384.0,
-        "ma25": 5331.48,
-        "ma50": 5709.94,
-        "disparity25": 100.99,
-        "disparity50": 94.29,
-        "primary_disparity": 100.99,
+        "close": 5328.0,
+        "ma25": 5329.24,
+        "ma50": 5708.82,
+        "disparity25": 99.98,
+        "disparity50": 93.33,
+        "primary_disparity": 99.98,
         "zone": "cooldown"
       }
     ]
@@ -196841,12 +196591,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 952000.0,
-        "ma25": 915520.0,
-        "ma50": 981900.0,
-        "disparity25": 103.98,
-        "disparity50": 96.95,
-        "primary_disparity": 103.98,
+        "close": 929000.0,
+        "ma25": 914600.0,
+        "ma50": 981440.0,
+        "disparity25": 101.57,
+        "disparity50": 94.66,
+        "primary_disparity": 101.57,
         "zone": "cooldown"
       }
     ]
@@ -199290,13 +199040,13 @@
       },
       {
         "date": "2026-12-23",
-        "close": 7639.0,
-        "ma25": 7215.12,
-        "ma50": 7762.8,
-        "disparity25": 105.87,
-        "disparity50": 98.41,
-        "primary_disparity": 105.87,
-        "zone": "normal"
+        "close": 7529.0,
+        "ma25": 7210.72,
+        "ma50": 7760.6,
+        "disparity25": 104.41,
+        "disparity50": 97.02,
+        "primary_disparity": 104.41,
+        "zone": "cooldown"
       }
     ]
   },
@@ -201739,13 +201489,13 @@
       },
       {
         "date": "2026-12-23",
-        "close": 2558.5,
-        "ma25": 2433.16,
-        "ma50": 2509.77,
-        "disparity25": 105.15,
-        "disparity50": 101.94,
-        "primary_disparity": 105.15,
-        "zone": "normal"
+        "close": 2542.5,
+        "ma25": 2432.52,
+        "ma50": 2509.45,
+        "disparity25": 104.52,
+        "disparity50": 101.32,
+        "primary_disparity": 104.52,
+        "zone": "cooldown"
       }
     ]
   },
@@ -201766,16 +201516,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 224.39,
-        "ma25": 229.39,
-        "ma50": 225.08,
-        "disparity25": 97.82,
-        "disparity50": 99.7,
-        "primary_disparity": 97.82,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 220.91,
@@ -204194,6 +203934,16 @@
         "disparity25": 97.7,
         "disparity50": 81.76,
         "primary_disparity": 97.7,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 319.0,
+        "ma25": 346.16,
+        "ma50": 409.66,
+        "disparity25": 92.15,
+        "disparity50": 77.87,
+        "primary_disparity": 92.15,
         "zone": "cooldown"
       }
     ]
@@ -206637,12 +206387,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 2965.5,
-        "ma25": 2883.08,
-        "ma50": 3092.28,
-        "disparity25": 102.86,
-        "disparity50": 95.9,
-        "primary_disparity": 102.86,
+        "close": 2937.0,
+        "ma25": 2881.94,
+        "ma50": 3091.71,
+        "disparity25": 101.91,
+        "disparity50": 95.0,
+        "primary_disparity": 101.91,
         "zone": "cooldown"
       }
     ]
@@ -209173,16 +208923,6 @@
         "disparity50": 122.89,
         "primary_disparity": 120.09,
         "zone": "caution"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 226.3,
-        "ma25": 193.65,
-        "ma50": 188.02,
-        "disparity25": 116.86,
-        "disparity50": 120.36,
-        "primary_disparity": 116.86,
-        "zone": "normal"
       }
     ]
   },
@@ -211712,16 +211452,6 @@
         "disparity50": 122.07,
         "primary_disparity": 119.0,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 248.63,
-        "ma25": 240.91,
-        "ma50": 232.31,
-        "disparity25": 103.2,
-        "disparity50": 107.02,
-        "primary_disparity": 103.2,
-        "zone": "cooldown"
       }
     ]
   },
@@ -214251,16 +213981,6 @@
         "disparity50": 103.38,
         "primary_disparity": 120.64,
         "zone": "caution"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 632.87,
-        "ma25": 574.44,
-        "ma50": 659.01,
-        "disparity25": 110.17,
-        "disparity50": 96.03,
-        "primary_disparity": 110.17,
-        "zone": "normal"
       }
     ]
   },
@@ -216789,16 +216509,6 @@
         "disparity25": 113.48,
         "disparity50": 109.58,
         "primary_disparity": 113.48,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 350.93,
-        "ma25": 332.06,
-        "ma50": 340.11,
-        "disparity25": 105.68,
-        "disparity50": 103.18,
-        "primary_disparity": 105.68,
         "zone": "normal"
       }
     ]
@@ -219329,16 +219039,6 @@
         "disparity50": 64.05,
         "primary_disparity": 90.28,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 31.65,
-        "ma25": 37.56,
-        "ma50": 52.33,
-        "disparity25": 84.26,
-        "disparity50": 60.48,
-        "primary_disparity": 84.26,
-        "zone": "cooldown"
       }
     ]
   },
@@ -219359,16 +219059,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 1160.85,
-        "ma25": 1035.55,
-        "ma50": 1014.64,
-        "disparity25": 112.1,
-        "disparity50": 114.41,
-        "primary_disparity": 112.1,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 1175.73,
@@ -221787,6 +221477,16 @@
         "disparity25": 104.94,
         "disparity50": 101.99,
         "primary_disparity": 104.94,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 1495.0,
+        "ma25": 1584.87,
+        "ma50": 1616.73,
+        "disparity25": 94.33,
+        "disparity50": 92.47,
+        "primary_disparity": 94.33,
         "zone": "cooldown"
       }
     ]
@@ -224317,16 +224017,6 @@
         "disparity50": 100.07,
         "primary_disparity": 110.2,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 271.96,
-        "ma25": 266.96,
-        "ma50": 290.69,
-        "disparity25": 101.87,
-        "disparity50": 93.56,
-        "primary_disparity": 101.87,
-        "zone": "cooldown"
       }
     ]
   },
@@ -226856,16 +226546,6 @@
         "disparity50": 98.5,
         "primary_disparity": 105.9,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 181.71,
-        "ma25": 183.94,
-        "ma50": 196.91,
-        "disparity25": 98.79,
-        "disparity50": 92.28,
-        "primary_disparity": 98.79,
-        "zone": "cooldown"
       }
     ]
   },
@@ -227199,7 +226879,7 @@
       {
         "date": "2026-02-06",
         "close": 369.58,
-        "ma25": 336.27,
+        "ma25": 336.26,
         "ma50": 332.11,
         "disparity25": 109.91,
         "disparity50": 111.28,
@@ -229394,16 +229074,6 @@
         "disparity25": 101.97,
         "disparity50": 95.33,
         "primary_disparity": 101.97,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 329.44,
-        "ma25": 330.24,
-        "ma50": 351.63,
-        "disparity25": 99.76,
-        "disparity50": 93.69,
-        "primary_disparity": 99.76,
         "zone": "cooldown"
       }
     ]
@@ -234493,6 +234163,16 @@
         "disparity50": 99.18,
         "primary_disparity": 101.7,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-22",
+        "close": 69.22,
+        "ma25": 68.15,
+        "ma50": 69.62,
+        "disparity25": 101.57,
+        "disparity50": 99.42,
+        "primary_disparity": 101.57,
+        "zone": "cooldown"
       }
     ]
   },
@@ -237021,16 +236701,6 @@
         "disparity25": 108.55,
         "disparity50": 101.07,
         "primary_disparity": 108.55,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 799.2,
-        "ma25": 758.82,
-        "ma50": 809.55,
-        "disparity25": 105.32,
-        "disparity50": 98.72,
-        "primary_disparity": 105.32,
         "zone": "normal"
       }
     ]
@@ -239602,16 +239272,6 @@
     "primary_window": 25,
     "data": [
       {
-        "date": "2025-12-22",
-        "close": 948.04,
-        "ma25": 933.88,
-        "ma50": 962.77,
-        "disparity25": 101.52,
-        "disparity50": 98.47,
-        "primary_disparity": 101.52,
-        "zone": "cooldown"
-      },
-      {
         "date": "2025-12-23",
         "close": 938.09,
         "ma25": 935.67,
@@ -242030,6 +241690,16 @@
         "disparity50": 86.02,
         "primary_disparity": 99.98,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 990.0,
+        "ma25": 1057.4,
+        "ma50": 1216.5,
+        "disparity25": 93.63,
+        "disparity50": 81.38,
+        "primary_disparity": 93.63,
+        "zone": "cooldown"
       }
     ]
   },
@@ -242050,16 +241720,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 164.5,
-        "ma25": 153.19,
-        "ma50": 159.62,
-        "disparity25": 107.38,
-        "disparity50": 103.06,
-        "primary_disparity": 107.38,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 158.66,
@@ -244479,6 +244139,16 @@
         "disparity50": 94.5,
         "primary_disparity": 103.64,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 201.0,
+        "ma25": 203.3,
+        "ma50": 221.79,
+        "disparity25": 98.87,
+        "disparity50": 90.63,
+        "primary_disparity": 98.87,
+        "zone": "cooldown"
       }
     ]
   },
@@ -244863,7 +244533,7 @@
         "date": "2026-02-13",
         "close": 1165.63,
         "ma25": 1096.56,
-        "ma50": 1020.72,
+        "ma50": 1020.71,
         "disparity25": 106.3,
         "disparity50": 114.2,
         "primary_disparity": 106.3,
@@ -245261,7 +244931,7 @@
       },
       {
         "date": "2026-04-14",
-        "close": 1359.33,
+        "close": 1359.34,
         "ma25": 1133.07,
         "ma50": 1141.89,
         "disparity25": 119.97,
@@ -247007,16 +246677,6 @@
         "disparity25": 114.53,
         "disparity50": 117.7,
         "primary_disparity": 114.53,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 1418.26,
-        "ma25": 1342.23,
-        "ma50": 1304.09,
-        "disparity25": 105.66,
-        "disparity50": 108.75,
-        "primary_disparity": 105.66,
         "zone": "normal"
       }
     ]
@@ -249480,12 +249140,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 563000.0,
-        "ma25": 494060.0,
-        "ma50": 465980.0,
-        "disparity25": 113.95,
-        "disparity50": 120.82,
-        "primary_disparity": 113.95,
+        "close": 550000.0,
+        "ma25": 493540.0,
+        "ma50": 465720.0,
+        "disparity25": 111.44,
+        "disparity50": 118.1,
+        "primary_disparity": 111.44,
         "zone": "normal"
       }
     ]
@@ -251949,12 +251609,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 158400.0,
-        "ma25": 141392.0,
-        "ma50": 141874.0,
-        "disparity25": 112.03,
-        "disparity50": 111.65,
-        "primary_disparity": 112.03,
+        "close": 155700.0,
+        "ma25": 141284.0,
+        "ma50": 141820.0,
+        "disparity25": 110.2,
+        "disparity50": 109.79,
+        "primary_disparity": 110.2,
         "zone": "normal"
       }
     ]
@@ -254418,12 +254078,12 @@
       },
       {
         "date": "2026-12-23",
-        "close": 2274000.0,
-        "ma25": 2020520.0,
-        "ma50": 1929880.0,
-        "disparity25": 112.55,
-        "disparity50": 117.83,
-        "primary_disparity": 112.55,
+        "close": 2210000.0,
+        "ma25": 2017960.0,
+        "ma50": 1928600.0,
+        "disparity25": 109.52,
+        "disparity50": 114.59,
+        "primary_disparity": 109.52,
         "zone": "normal"
       }
     ]
@@ -254445,16 +254105,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 979.77,
-        "ma25": 895.69,
-        "ma50": 947.18,
-        "disparity25": 109.39,
-        "disparity50": 103.44,
-        "primary_disparity": 109.39,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 1008.44,
@@ -256874,6 +256524,16 @@
         "disparity50": 78.04,
         "primary_disparity": 97.8,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 759.0,
+        "ma25": 852.12,
+        "ma50": 1064.68,
+        "disparity25": 89.07,
+        "disparity50": 71.29,
+        "primary_disparity": 89.07,
+        "zone": "cooldown"
       }
     ]
   },
@@ -256894,16 +256554,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 1466.3,
-        "ma25": 1357.75,
-        "ma50": 1343.73,
-        "disparity25": 108.0,
-        "disparity50": 109.12,
-        "primary_disparity": 108.0,
-        "zone": "normal"
-      },
       {
         "date": "2025-12-23",
         "close": 1501.09,
@@ -259322,6 +258972,16 @@
         "disparity25": 90.91,
         "disparity50": 84.18,
         "primary_disparity": 90.91,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 2115.0,
+        "ma25": 2555.6,
+        "ma50": 2762.4,
+        "disparity25": 82.76,
+        "disparity50": 76.56,
+        "primary_disparity": 82.76,
         "zone": "cooldown"
       }
     ]
@@ -261852,16 +261512,6 @@
         "disparity50": 105.27,
         "primary_disparity": 112.63,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 207.01,
-        "ma25": 188.28,
-        "ma50": 199.06,
-        "disparity25": 109.95,
-        "disparity50": 103.99,
-        "primary_disparity": 109.95,
-        "zone": "normal"
       }
     ]
   },
@@ -264390,16 +264040,6 @@
         "disparity25": 111.09,
         "disparity50": 94.3,
         "primary_disparity": 111.09,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 25.98,
-        "ma25": 23.85,
-        "ma50": 27.77,
-        "disparity25": 108.95,
-        "disparity50": 93.55,
-        "primary_disparity": 108.95,
         "zone": "normal"
       }
     ]
@@ -266930,16 +266570,6 @@
         "disparity50": 93.39,
         "primary_disparity": 108.42,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 348.72,
-        "ma25": 329.18,
-        "ma50": 376.32,
-        "disparity25": 105.94,
-        "disparity50": 92.67,
-        "primary_disparity": 105.94,
-        "zone": "normal"
       }
     ]
   },
@@ -269469,16 +269099,6 @@
         "disparity50": 97.04,
         "primary_disparity": 107.95,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 48.53,
-        "ma25": 44.98,
-        "ma50": 49.51,
-        "disparity25": 107.9,
-        "disparity50": 98.02,
-        "primary_disparity": 107.9,
-        "zone": "normal"
       }
     ]
   },
@@ -269499,16 +269119,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 217.52,
-        "ma25": 219.25,
-        "ma50": 226.55,
-        "disparity25": 99.21,
-        "disparity50": 96.01,
-        "primary_disparity": 99.21,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 217.52,
@@ -271928,6 +271538,16 @@
         "disparity50": 98.42,
         "primary_disparity": 103.64,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 219.5,
+        "ma25": 217.52,
+        "ma50": 228.72,
+        "disparity25": 100.91,
+        "disparity50": 95.97,
+        "primary_disparity": 100.91,
+        "zone": "cooldown"
       }
     ]
   },
@@ -271948,16 +271568,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 256.07,
-        "ma25": 268.78,
-        "ma50": 274.59,
-        "disparity25": 95.27,
-        "disparity50": 93.26,
-        "primary_disparity": 95.27,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 253.67,
@@ -274377,6 +273987,16 @@
         "disparity50": 99.24,
         "primary_disparity": 106.08,
         "zone": "normal"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 289.5,
+        "ma25": 271.06,
+        "ma50": 288.03,
+        "disparity25": 106.8,
+        "disparity50": 100.51,
+        "primary_disparity": 106.8,
+        "zone": "normal"
       }
     ]
   },
@@ -274397,16 +274017,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 1384.73,
-        "ma25": 1420.57,
-        "ma50": 1383.1,
-        "disparity25": 97.48,
-        "disparity50": 100.12,
-        "primary_disparity": 97.48,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 1386.36,
@@ -276826,6 +276436,16 @@
         "disparity50": 98.21,
         "primary_disparity": 107.05,
         "zone": "normal"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 1545.0,
+        "ma25": 1520.8,
+        "ma50": 1641.6,
+        "disparity25": 101.59,
+        "disparity50": 94.12,
+        "primary_disparity": 101.59,
+        "zone": "cooldown"
       }
     ]
   },
@@ -276846,16 +276466,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 141.32,
-        "ma25": 137.94,
-        "ma50": 137.75,
-        "disparity25": 102.45,
-        "disparity50": 102.59,
-        "primary_disparity": 102.45,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 139.87,
@@ -279275,6 +278885,16 @@
         "disparity50": 88.57,
         "primary_disparity": 95.16,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 143.5,
+        "ma25": 154.78,
+        "ma50": 166.23,
+        "disparity25": 92.71,
+        "disparity50": 86.33,
+        "primary_disparity": 92.71,
+        "zone": "cooldown"
       }
     ]
   },
@@ -279295,16 +278915,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 41.75,
-        "ma25": 42.02,
-        "ma50": 42.51,
-        "disparity25": 99.36,
-        "disparity50": 98.2,
-        "primary_disparity": 99.36,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 41.7,
@@ -281724,6 +281334,16 @@
         "disparity50": 84.06,
         "primary_disparity": 99.72,
         "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 39.8,
+        "ma25": 40.76,
+        "ma50": 48.13,
+        "disparity25": 97.64,
+        "disparity50": 82.7,
+        "primary_disparity": 97.64,
+        "zone": "cooldown"
       }
     ]
   },
@@ -281744,16 +281364,6 @@
     "disparity_meaningful": true,
     "primary_window": 25,
     "data": [
-      {
-        "date": "2025-12-22",
-        "close": 228.55,
-        "ma25": 233.31,
-        "ma50": 250.53,
-        "disparity25": 97.96,
-        "disparity50": 91.23,
-        "primary_disparity": 97.96,
-        "zone": "cooldown"
-      },
       {
         "date": "2025-12-23",
         "close": 225.66,
@@ -284172,6 +283782,16 @@
         "disparity25": 98.41,
         "disparity50": 84.98,
         "primary_disparity": 98.41,
+        "zone": "cooldown"
+      },
+      {
+        "date": "2026-12-23",
+        "close": 236.5,
+        "ma25": 248.38,
+        "ma50": 287.11,
+        "disparity25": 95.22,
+        "disparity50": 82.37,
+        "primary_disparity": 95.22,
         "zone": "cooldown"
       }
     ]
@@ -286702,16 +286322,6 @@
         "disparity50": 99.58,
         "primary_disparity": 112.13,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 226.54,
-        "ma25": 216.57,
-        "ma50": 241.99,
-        "disparity25": 104.6,
-        "disparity50": 93.62,
-        "primary_disparity": 104.6,
-        "zone": "cooldown"
       }
     ]
   },
@@ -286895,7 +286505,7 @@
       {
         "date": "2026-01-15",
         "close": 452.91,
-        "ma25": 474.97,
+        "ma25": 474.96,
         "ma50": 481.71,
         "disparity25": 95.36,
         "disparity50": 94.02,
@@ -289240,16 +288850,6 @@
         "disparity25": 97.71,
         "disparity50": 91.8,
         "primary_disparity": 97.71,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 458.91,
-        "ma25": 467.19,
-        "ma50": 498.11,
-        "disparity25": 98.23,
-        "disparity50": 92.13,
-        "primary_disparity": 98.23,
         "zone": "cooldown"
       }
     ]
@@ -291780,16 +291380,6 @@
         "disparity50": 105.02,
         "primary_disparity": 105.1,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 272.83,
-        "ma25": 257.13,
-        "ma50": 257.0,
-        "disparity25": 106.11,
-        "disparity50": 106.16,
-        "primary_disparity": 106.11,
-        "zone": "normal"
       }
     ]
   },
@@ -294319,16 +293909,6 @@
         "disparity50": 98.0,
         "primary_disparity": 103.66,
         "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 289.92,
-        "ma25": 280.17,
-        "ma50": 294.83,
-        "disparity25": 103.48,
-        "disparity50": 98.33,
-        "primary_disparity": 103.48,
-        "zone": "cooldown"
       }
     ]
   },
@@ -294365,7 +293945,7 @@
         "ma25": 639.07,
         "ma50": 656.65,
         "disparity25": 103.7,
-        "disparity50": 100.92,
+        "disparity50": 100.93,
         "primary_disparity": 103.7,
         "zone": "cooldown"
       },
@@ -295253,7 +294833,7 @@
         "date": "2026-05-04",
         "close": 608.9,
         "ma25": 630.98,
-        "ma50": 627.69,
+        "ma50": 627.68,
         "disparity25": 96.5,
         "disparity50": 97.01,
         "primary_disparity": 96.5,
@@ -296857,16 +296437,6 @@
         "disparity25": 112.54,
         "disparity50": 111.26,
         "primary_disparity": 112.54,
-        "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 732.04,
-        "ma25": 646.22,
-        "ma50": 649.14,
-        "disparity25": 113.28,
-        "disparity50": 112.77,
-        "primary_disparity": 113.28,
         "zone": "normal"
       }
     ]
@@ -299397,16 +298967,6 @@
         "disparity50": 102.56,
         "primary_disparity": 112.35,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 118.06,
-        "ma25": 107.64,
-        "ma50": 117.57,
-        "disparity25": 109.68,
-        "disparity50": 100.42,
-        "primary_disparity": 109.68,
-        "zone": "normal"
       }
     ]
   },
@@ -301936,16 +301496,6 @@
         "disparity50": 104.31,
         "primary_disparity": 116.72,
         "zone": "normal"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 52.27,
-        "ma25": 47.09,
-        "ma50": 52.03,
-        "disparity25": 110.99,
-        "disparity50": 100.45,
-        "primary_disparity": 110.99,
-        "zone": "normal"
       }
     ]
   },
@@ -304474,16 +304024,6 @@
         "disparity25": 103.17,
         "disparity50": 77.79,
         "primary_disparity": 103.17,
-        "zone": "cooldown"
-      },
-      {
-        "date": "2026-12-22",
-        "close": 93.03,
-        "ma25": 95.75,
-        "ma50": 125.4,
-        "disparity25": 97.16,
-        "disparity50": 74.19,
-        "primary_disparity": 97.16,
         "zone": "cooldown"
       }
     ]
